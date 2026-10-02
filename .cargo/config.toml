@@ -3,3 +3,7 @@ incompatible-publish-age = "deny"
 
 [registry]
 global-min-publish-age = "14 days"
+
+[env]
+# Build the guests in one canonical environment on every supported host architecture.
+DOCKER_DEFAULT_PLATFORM = { value = "linux/amd64", force = true }
