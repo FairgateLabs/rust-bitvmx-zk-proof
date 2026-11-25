@@ -4,7 +4,7 @@ use std::path::PathBuf;
 use risc0_build::{DockerOptionsBuilder, GuestOptionsBuilder};
 
 const RISC0_DOCKER_IMAGE: &str =
-    "r0.1.88.0@sha256:3e12f71bacd27527a61dea96fa0e53e468c99aa261d3a1019b593f6dbd943eb3";
+    "r0.1.97.0@sha256:7ae0a27fa72b10fb5c1066005bd949ae43dc4ead8a284f2d6572b99c82ab4468";
 
 fn main() {
     let skip_build = std::env::var("RISC0_SKIP_BUILD").is_ok_and(|value| !value.is_empty());
